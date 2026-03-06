@@ -1,0 +1,10 @@
+/app/
+/auth/
+/client/
+/commande/
+/dashboard/
+/db/
+/module-info.class
+/produit/
+/report/
+/utils/
